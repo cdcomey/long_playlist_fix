@@ -3,7 +3,7 @@
   "name": "Long Playlist Fix",
   "version": "1.0",
 
-  "description": "Manually re-enables autoplay on playlists with over 300 videos, as there is currently a bug with YouTube that prevents this",
+  "description": "YouTube currently has a bug where playlists will not autoplay if the video index is over 300. This is a simple fix that clicks on the play-next button once such a video is finished",
 
   "permissions": ["activeTab"],
 
